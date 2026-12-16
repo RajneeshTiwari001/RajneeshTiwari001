@@ -2,7 +2,7 @@
   <img width="100%" alt="Rajneesh Tiwari — Developer" src="./assets/banner.svg" />
   <img alt="Building for the web • Learning by doing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6495ED&center=true&vCenter=true&width=500&lines=Building+for+the+web;Learning+by+doing;One+commit+at+a+time" />
   
-  [Portfolio](https://github.com/RajneeshTiwari001/rajneesh-portfolio) · [LinkedIn](https://www.linkedin.com/in/rajneesh-tiwari-2731b6326/)
+  [Portfolio](https://rajneesh-portfolio-three.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rajneesh-tiwari-2731b6326/)
 </div>
 
 ## About
@@ -28,7 +28,7 @@ I'm a Data Science undergraduate exploring software engineering through hands-on
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [TaskFlow](https://github.com/RajneeshTiwari001/Task-Manager-UI) | Task management dashboard with dynamic rendering and local persistence | HTML · CSS · JS |
-| [Rajneesh Portfolio](https://github.com/RajneeshTiwari001/rajneesh-portfolio) | Personal website showcasing projects and skills | Web development |
+| [Rajneesh Portfolio](https://github.com/RajneeshTiwari001/rajneesh-portfolio) | Personal website showcasing projects and skills · [Live demo](https://rajneesh-portfolio-three.vercel.app/) | React · Vite |
 
 ## GitHub activity
 
