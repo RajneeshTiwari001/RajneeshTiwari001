@@ -11,7 +11,7 @@ I'm a Data Science undergraduate exploring software engineering through hands-on
 
 - Building **TaskFlow**, a vanilla JavaScript task management dashboard.
 - Practicing data structures and algorithms in Java.
-- Interested in frontend development internships.
+- Interested in full-stack development internships.
 
 ## Technical toolkit
 
