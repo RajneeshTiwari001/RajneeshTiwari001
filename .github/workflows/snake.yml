@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['.github/workflows/snake.yml']
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
